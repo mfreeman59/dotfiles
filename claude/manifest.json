@@ -25,6 +25,12 @@
     }
   },
   "plugins": {
+    "cc-plugin-agents-md@builtin": true,
+    "cc-plugin-easel@builtin": true,
+    "cc-plugin-plugin-authoring@builtin": true,
+    "cc-plugin-privacy@builtin": true,
+    "cc-plugin-telemetry@builtin": true,
+    "cc-plugin-you-should-know@builtin": false,
     "claude-md-management@claude-plugins-official": true,
     "code-review@claude-plugins-official": true,
     "commit-commands@claude-plugins-official": true,
