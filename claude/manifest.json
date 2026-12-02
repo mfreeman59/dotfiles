@@ -30,6 +30,7 @@
     "cc-plugin-plugin-authoring@builtin": true,
     "cc-plugin-privacy@builtin": true,
     "cc-plugin-telemetry@builtin": true,
+    "cc-plugin-verbs@builtin": true,
     "cc-plugin-you-should-know@builtin": false,
     "claude-md-management@claude-plugins-official": true,
     "code-review@claude-plugins-official": true,
