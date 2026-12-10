@@ -10,6 +10,11 @@
         "at": "2026-10-23",
         "id": "supabase/agent-skills@supabase-postgres-best-practices",
         "reason": "導入済みの supabase プラグインに同じスキルが同梱されている"
+      },
+      {
+        "at": "2026-12-11",
+        "id": "tmhsdigital/mobile-app-developer-tools@mobile-testing",
+        "reason": ""
       }
     ],
     "watch": []
@@ -26,7 +31,6 @@
   },
   "plugins": {
     "cc-plugin-agents-md@builtin": true,
-    "cc-plugin-easel@builtin": true,
     "cc-plugin-plugin-authoring@builtin": true,
     "cc-plugin-privacy@builtin": true,
     "cc-plugin-telemetry@builtin": true,
