@@ -46,6 +46,7 @@
   },
   "plugins": {
     "cc-plugin-agents-md@builtin": true,
+    "cc-plugin-easel@builtin": true,
     "cc-plugin-plugin-authoring@builtin": true,
     "cc-plugin-privacy@builtin": true,
     "cc-plugin-telemetry@builtin": true,
