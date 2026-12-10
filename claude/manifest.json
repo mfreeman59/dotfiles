@@ -13,6 +13,11 @@
       },
       {
         "at": "2026-12-11",
+        "id": "test-generator@anthropic-plugin-directory",
+        "reason": ""
+      },
+      {
+        "at": "2026-12-11",
         "id": "tmhsdigital/mobile-app-developer-tools@mobile-testing",
         "reason": ""
       }
